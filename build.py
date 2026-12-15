@@ -24,9 +24,18 @@ icons = {
     'download': '<path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>',
 }
 
-downloads = {
+backup_downloads = {
     'cad': 'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.0/MosuCAD_Overseas_v1.0.0_Windows.zip',
     'desktop': 'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.0/MosuTranslator_Overseas_v1.0.0_Windows_x64_Setup.exe',
+}
+
+downloads = {
+    key: 'https://mosu-download-1347786007.cos.ap-shanghai.myqcloud.com/' + url.split('/', 3)[3]
+    for key, url in backup_downloads.items()
+}
+backup_labels = {
+    'zh': '备用下载', 'en': 'Mirror download', 'ru': 'Зеркало',
+    'th': 'ลิงก์สำรอง', 'vi': 'Link dự phòng',
 }
 
 desktop_formats_by_lang = {
@@ -55,8 +64,11 @@ def action(label, target='contact', style='primary', symbol='arrow'):
     return f'<button class="btn {style}" data-open="{target}">{label} {icon(symbol)}</button>'
 
 
-def download_link(label, key, style='primary'):
-    return f'<a class="btn {style}" href="{downloads[key]}" rel="noopener">{label} {icon("download")}</a>'
+def download_link(label, key, lang, style='primary'):
+    return (
+        f'<a class="btn {style}" href="{downloads[key]}" rel="noopener">{label} {icon("download")}</a>'
+        f'<a class="btn link" href="{backup_downloads[key]}" rel="noopener">{backup_labels[lang]}</a>'
+    )
 
 
 def locale_url(lang):
@@ -118,12 +130,12 @@ for n, h, v, p, g, r, q, c in locales:
             formats = 'DWG · DXF' if not i else desktop_formats_by_lang[lang]
             system = cad_system_by_lang[lang] if not i else 'Windows 10 / 11 · x64'
             intro = f'<div class="symbol">{icon(key)}</div><h3>{title}</h3><p>{summary}</p>'
-            products += f'<article>{intro}<ul><li>{p[3 + i * 4]}</li><li>{p[4 + i * 4]}</li></ul><div class="actions">{download_link(p[10], key)}{action(p[9], key, "link")}</div></article>'
+            products += f'<article>{intro}<ul><li>{p[3 + i * 4]}</li><li>{p[4 + i * 4]}</li></ul><div class="actions">{download_link(p[10], key, lang)}{action(p[9], key, "link")}</div></article>'
             dialogs += modal(
                 key,
                 title,
                 f'<p>{summary}</p><b>{c[8]}</b><p>{system}</p><b>{c[5]}</b><p>{formats}</p><p>{q[3]}</p>'
-                f'<div class="actions">{download_link(p[10], key)}{action(n[6], "contact", "outline")}</div>',
+                f'<div class="actions">{download_link(p[10], key, lang)}{action(n[6], "contact", "outline")}</div>',
             )
         badge = f'<small>{r[3]}</small>' if i == 2 else ''
         amount = [598, 698, 998][i]
