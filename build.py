@@ -6,7 +6,7 @@ SITE_ORIGIN = 'https://mosutranslator.com'
 OG_IMAGE = f'{SITE_ORIGIN}/assets/og-cover.jpg'
 
 # Confirmed public contact channels (leave empty to hide until confirmed by owner)
-WHATSAPP_NUMBER = ''   # digits only, e.g. '8613800000000' -> https://wa.me/...
+WHATSAPP_NUMBER = '8613787077460'   # digits only, e.g. '8613800000000' -> https://wa.me/...
 SUPPORT_EMAIL = 'mosucad@163.com'
 
 lines = [escape(s).split('|') for s in (root / 'copy.txt').read_text('utf-8-sig').splitlines() if s.strip()]
