@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mosutranslator.com/sitemap.xml

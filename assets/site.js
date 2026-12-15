@@ -8,6 +8,15 @@ function toggle(on){
 document.addEventListener('click', e => {
   if (!e.target.closest('.langs')) $('.langs').open = false
   toggle(Boolean(e.target.closest('.menu')) && !$('nav').classList.contains('show'))
+  const copyBtn = e.target.closest('[data-copy]')
+  if (copyBtn) {
+    navigator.clipboard?.writeText(copyBtn.dataset.copy).then(() => {
+      const prev = copyBtn.textContent
+      copyBtn.textContent = copyBtn.dataset.copied || prev
+      setTimeout(() => { copyBtn.textContent = prev }, 1800)
+    }).catch(() => {})
+    return
+  }
   const trigger = e.target.closest('[data-open]')
   if (trigger) {
     const d = $('#' + trigger.dataset.open)
