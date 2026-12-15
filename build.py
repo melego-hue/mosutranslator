@@ -10,7 +10,10 @@ icons = {
 'zoom':'<path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>',
 'cad':'<path d="M3 8l9-5 9 5v9l-9 5-9-5zM3 8l9 5 9-5m-9 5v9M7 6l9 5"/>',
 'desktop':'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10M3 13h18"/>',
-'menu':'<path d="M3 6h18M3 12h18M3 18h18"/>'}
+'menu':'<path d="M3 6h18M3 12h18M3 18h18"/>','download':'<path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>'}
+downloads = {'cad':'https://github.com/melego-hue/mosutranslator/releases/download/v1.0.0-overseas/MosuCAD_Overseas_v1.0.0_Windows.zip','desktop':'https://github.com/melego-hue/mosutranslator/releases/download/v1.0.0-overseas/MosuTranslator_Overseas_v1.0.0_Windows_x64_Setup.exe'}
+def download_link(label,key,style='primary'):
+    return f'<a class="btn {style}" href="{downloads[key]}" rel="noopener">{label} {icon("download")}</a>'
 def icon(k):
     return f'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">{icons[k]}</svg>'
 def action(label,target='contact',style='primary',symbol='arrow'):
@@ -33,8 +36,8 @@ for n,h,v,p,g,r,q,c in locales:
             formats = 'DWG · DXF' if not i else 'DWG / DXF · PDF · XLSX / XLS · DOCX / DOC · PPTX / PPT · PNG / JPG · SRT / VTT / ASS'
             system = 'Windows · AutoCAD' if not i else 'Windows 10 / 11 · x64'
             intro = f'<div class="symbol">{icon(key)}</div><h3>{title}</h3><p>{summary}</p>'
-            products += f'<article>{intro}<ul><li>{p[3+i*4]}</li><li>{p[4+i*4]}</li></ul>{action(p[9],key,"link")}</article>'
-            dialogs += modal(key,title,f'<p>{summary}</p><b>{c[8]}</b><p>{system}</p><b>{c[5]}</b><p>{formats}</p><p>{q[3]}</p>{action(n[6])}')
+            products += f'<article>{intro}<ul><li>{p[3+i*4]}</li><li>{p[4+i*4]}</li></ul><div class="actions">{download_link(p[10],key)}{action(p[9],key,"link")}</div></article>'
+            dialogs += modal(key,title,f'<p>{summary}</p><b>{c[8]}</b><p>{system}</p><b>{c[5]}</b><p>{formats}</p><p>{q[3]}</p><div class="actions">{download_link(p[10],key)}{action(n[6],"contact","outline")}</div>')
         badge = f'<small>{r[3]}</small>' if i==2 else ''
         prices += f'<article class="{key}">{badge}<h3>{title}</h3><strong>¥{[598,698,998][i]} <em>/ {r[4]}</em></strong><p>{summary}</p>{action(r[6],"contact","primary" if i==2 else "outline")}</article>'
     steps = ''.join(f'<article><small>0{i}</small><h3>{g[2*i-1]}</h3><p>{g[2*i]}</p></article>' for i in range(1,4))
