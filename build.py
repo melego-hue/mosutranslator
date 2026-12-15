@@ -11,7 +11,7 @@ icons = {
 'cad':'<path d="M3 8l9-5 9 5v9l-9 5-9-5zM3 8l9 5 9-5m-9 5v9M7 6l9 5"/>',
 'desktop':'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10M3 13h18"/>',
 'menu':'<path d="M3 6h18M3 12h18M3 18h18"/>','download':'<path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>'}
-downloads = {'cad':'https://github.com/melego-hue/mosutranslator/releases/download/v1.0.0-overseas/MosuCAD_Overseas_v1.0.0_Windows.zip','desktop':'https://github.com/melego-hue/mosutranslator/releases/download/v1.0.0-overseas/MosuTranslator_Overseas_v1.0.0_Windows_x64_Setup.exe'}
+downloads = {'cad':'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.0/MosuCAD_Overseas_v1.0.0_Windows.zip','desktop':'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.0/MosuTranslator_Overseas_v1.0.0_Windows_x64_Setup.exe'}
 def download_link(label,key,style='primary'):
     return f'<a class="btn {style}" href="{downloads[key]}" rel="noopener">{label} {icon("download")}</a>'
 def icon(k):
