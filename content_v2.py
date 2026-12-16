@@ -211,9 +211,20 @@ V2 = {
             'subtitle': '我们持续维护海外版 CAD 插件、独立桌面版与香港授权服务。每一版改动透明记录，让团队采购更放心。',
             'releases': [
                 {
-                    'ver': 'v1.0.1',
+                    'ver': 'v1.0.2',
                     'date': '2026-12-16',
                     'badge': '桌面版最新',
+                    'title': '独立桌面版 v1.0.2：西里尔 OCR 自动补模与扫描件排版/千分位校验修复',
+                    'items': [
+                        '西里尔 OCR 模型纳入官方分发并支持识别前自动静默补全：修复无预设模型的电脑翻纯俄文/白俄文 PDF 整篇留原文的问题，支持双模型结果按框 IoU 合并。',
+                        '无依赖纯 Pillow 栅格表格线识别与数字校验加固：支持俄式空格/逗号千分位（如 14 441,18）及句末日期等价校验，消除误判回退原文。',
+                        '字号与擦除细节修复：补齐西里尔上下伸字符与同栏行距上限收敛消除超大字号挤压，支持按保护区间水平切片擦除及常见发票标题放行。',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': '历史版本',
                     'title': '独立桌面版 v1.0.1 质量与排版护栏更新',
                     'items': [
                         'PDF 扫描件离线西里尔 OCR 与原位排版护栏：新增双栏隔离、防越界与避头标点换行、同页字号统一及邮箱/网址粘连分离。',
@@ -389,9 +400,20 @@ V2 = {
             'subtitle': 'We actively maintain the overseas CAD Plugin, Standalone Desktop, and Hong Kong licensing infrastructure.',
             'releases': [
                 {
-                    'ver': 'v1.0.1',
+                    'ver': 'v1.0.2',
                     'date': '2026-12-16',
                     'badge': 'Latest Desktop',
+                    'title': 'Standalone Desktop v1.0.2: Cyrillic OCR Auto-Provisioning & Scan Layout/Numeric Fixes',
+                    'items': [
+                        'Bundled the Cyrillic OCR model into the component manifest with automatic pre-scan provisioning and dual-model IoU merging so Russian/Belarusian scanned PDFs translate reliably on fresh PCs.',
+                        'Replaced raster table border detection with dependency-free Pillow scanning and added grouped-thousands (e.g. 14 441,18) & trailing-dot date parity checks to eliminate false numeric rejections.',
+                        'Refined Cyrillic ascender/descender em sizing, stacked-line pitch caps, horizontal slice protection in raster erase, and high-confidence mixed-script invoice header handling.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'Previous Release',
                     'title': 'Standalone Desktop v1.0.1 Quality & Layout Guardrails',
                     'items': [
                         'PDF scan offline Cyrillic OCR & in-place layout guardrails: two-column isolation, overflow protection, unified page font sizing, and clean URL/email separation.',
@@ -567,9 +589,20 @@ V2 = {
             'subtitle': 'Мы регулярно развиваем плагин CAD, десктоп-версию и инфраструктуру лицензирования.',
             'releases': [
                 {
-                    'ver': 'v1.0.1',
+                    'ver': 'v1.0.2',
                     'date': '2026-12-16',
                     'badge': 'Актуальный Десктоп',
+                    'title': 'Десктоп v1.0.2: автоустановка кириллической модели OCR и исправление сканов PDF',
+                    'items': [
+                        'Кириллическая модель OCR включена в манифест и автоматически докачивается перед распознаванием, объединяя результаты латиницы и кириллицы по IoU.',
+                        'Определение растровых линий таблиц на чистом Pillow и поддержка европейских разделителей тысяч (14 441,18) с датами в конце предложений без ложного отката к оригиналу.',
+                        'Уточнён расчёт кегля для кириллицы, горизонтальное сегментное стирание возле сохранённых кодов и распознавание заголовков счетов (INVOICE).',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'Предыдущая версия',
                     'title': 'Обновление Десктоп v1.0.1: кириллический OCR и контроль качества Word',
                     'items': [
                         'Офлайн кириллический OCR и защита вёрстки сканов PDF: изоляция колонок, защита от выхода за границы, единый кегль и разделение URL/e-mail.',
@@ -745,9 +778,20 @@ V2 = {
             'subtitle': 'เราพัฒนาและดูแลปลั๊กอิน CAD เวอร์ชันเดสก์ท็อป และระบบลิขสิทธิ์ฮ่องกงอย่างต่อเนื่อง',
             'releases': [
                 {
-                    'ver': 'v1.0.1',
+                    'ver': 'v1.0.2',
                     'date': '2026-12-16',
                     'badge': 'เดสก์ท็อปล่าสุด',
+                    'title': 'อัปเดตเดสก์ท็อป v1.0.2: ดาวน์โหลดโมเดล OCR ซีริลลิกอัตโนมัติและแก้จัดหน้า PDF สแกน',
+                    'items': [
+                        'เพิ่มโมเดล OCR ภาษาซีริลลิกในแพ็กเกจและดาวน์โหลดอัตโนมัติก่อนสแกน พร้อมผสานผลลัพธ์สองโมเดลด้วย IoU ช่วยให้ไฟล์ PDF รัสเซียแปลได้ครบทุกเครื่อง',
+                        'ตรวจจับเส้นตารางด้วย Pillow โดยตรงและรองรับตัวเลขหลักพันแบบเว้นวรรค (14 441,18) รวมถึงวันที่ท้ายประโยคเพื่อลดการตีกลับเป็นต้นฉบับ',
+                        'ปรับการคำนวณขนาดอักษรซีริลลิกให้สม่ำเสมอ ลบพื้นหลังแบบแบ่งช่วงแนวนอนโดยไม่ทิ้งรอย และรองรับหัวข้อใบแจ้งหนี้ได้อย่างแม่นยำ',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'เวอร์ชันก่อนหน้า',
                     'title': 'อัปเดตเดสก์ท็อป v1.0.1: ยกระดับ OCR และคุณภาพการแปลเอกสาร Word',
                     'items': [
                         'OCR ภาษาซีริลลิกออฟไลน์และระบบกันล้นสำหรับ PDF สแกน: แยกคอลัมน์อัตโนมัติ ปรับขนาดฟอนต์ให้สม่ำเสมอ และแยก URL/อีเมลชัดเจน',
@@ -923,9 +967,20 @@ V2 = {
             'subtitle': 'Chúng tôi liên tục bảo trì và nâng cấp Plugin CAD, bản Desktop và hạ tầng cấp phép tại Hồng Kông.',
             'releases': [
                 {
-                    'ver': 'v1.0.1',
+                    'ver': 'v1.0.2',
                     'date': '2026-12-16',
                     'badge': 'Desktop Mới Nhất',
+                    'title': 'Desktop v1.0.2: Tự động tải mô hình OCR Cyrillic & sửa căn lề/số học PDF scan',
+                    'items': [
+                        'Đưa mô hình OCR Cyrillic vào gói cài đặt và tự động bổ sung trước khi quét, gộp kết quả hai mô hình theo IoU giúp dịch trọn vẹn PDF tiếng Nga trên mọi máy.',
+                        'Nhận diện khung bảng raster thuần Pillow và chuẩn hóa đối chiếu số hàng nghìn (14 441,18) cùng ngày cuối câu, loại bỏ lỗi giữ nguyên văn.',
+                        'Chuẩn hóa cỡ chữ Cyrillic, xóa nền cắt lát bảo vệ dòng giữ nguyên và xử lý chính xác tiêu đề hóa đơn.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'Phiên bản trước',
                     'title': 'Cập nhật Desktop v1.0.1: OCR chữ Cyrillic & bảo vệ chất lượng Word',
                     'items': [
                         'OCR Cyrillic offline và bảo vệ bố cục PDF scan: tách cột độc lập, chống tràn lề, đồng bộ cỡ chữ và tách sạch URL/email.',
