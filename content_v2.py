@@ -211,9 +211,20 @@ V2 = {
             'subtitle': '我们持续维护海外版 CAD 插件、独立桌面版与香港授权服务。每一版改动透明记录，让团队采购更放心。',
             'releases': [
                 {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': '桌面版最新',
+                    'title': '独立桌面版 v1.0.1 质量与排版护栏更新',
+                    'items': [
+                        'PDF 扫描件离线西里尔 OCR 与原位排版护栏：新增双栏隔离、防越界与避头标点换行、同页字号统一及邮箱/网址粘连分离。',
+                        'Word 俄语及外文标书质量护栏：新增静默重译兜底与原生批注标疑，修复审批抬头与超大单元格拆段，新增外译中中文排版规整。',
+                        '引擎上下文化与 ODA 组件体验升级：批量翻译注入章节上下文，ODA 安装失败时保留安装包并提供分步指引。',
+                    ],
+                },
+                {
                     'ver': 'v1.0.0',
                     'date': '2026-12-15',
-                    'badge': '当前正式版',
+                    'badge': '正式发布',
                     'title': '海外版双端正式发布（代码签名 + 香港授权 + 多线高速下载）',
                     'items': [
                         'CAD 插件全平台打包：单包内置 AutoCAD 2018–2027、中望 CAD 2024–2026、浩辰 CAD 2025–2027 共 12 个架构版本，附带 Ribbon 菜单、本地 RapidOCR 与 PdfToCad 组件。',
@@ -378,9 +389,20 @@ V2 = {
             'subtitle': 'We actively maintain the overseas CAD Plugin, Standalone Desktop, and Hong Kong licensing infrastructure.',
             'releases': [
                 {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'Latest Desktop',
+                    'title': 'Standalone Desktop v1.0.1 Quality & Layout Guardrails',
+                    'items': [
+                        'PDF scan offline Cyrillic OCR & in-place layout guardrails: two-column isolation, overflow protection, unified page font sizing, and clean URL/email separation.',
+                        'Word Russian & foreign tender quality guardrails: silent retry fallback, native review comments, fixed approval headers/large table cells, and Chinese typography polish.',
+                        'Section context injection for batch translation and improved ODA File Converter installer recovery & step-by-step guidance.',
+                    ],
+                },
+                {
                     'ver': 'v1.0.0',
                     'date': '2026-12-15',
-                    'badge': 'Current Release',
+                    'badge': 'Official Release',
                     'title': 'Overseas Edition v1.0.0 Official Launch',
                     'items': [
                         '12-band CAD Plugin bundle: AutoCAD 2018–2027, ZWCAD 2024–2026, GstarCAD 2025–2027 with Ribbon CUIX, local RapidOCR, and PdfToCad.',
@@ -545,9 +567,20 @@ V2 = {
             'subtitle': 'Мы регулярно развиваем плагин CAD, десктоп-версию и инфраструктуру лицензирования.',
             'releases': [
                 {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'Актуальный Десктоп',
+                    'title': 'Обновление Десктоп v1.0.1: кириллический OCR и контроль качества Word',
+                    'items': [
+                        'Офлайн кириллический OCR и защита вёрстки сканов PDF: изоляция колонок, защита от выхода за границы, единый кегль и разделение URL/e-mail.',
+                        'Контроль качества переводов Word для русскоязычных и зарубежных тендеров: тихий повтор, примечания к спорным местам, исправление шапок и крупных ячеек.',
+                        'Контекст разделов при пакетном переводе и улучшенная установка ODA File Converter с пошаговыми подсказками.',
+                    ],
+                },
+                {
                     'ver': 'v1.0.0',
                     'date': '2026-12-15',
-                    'badge': 'Текущий релиз',
+                    'badge': 'Официальный релиз',
                     'title': 'Официальный запуск зарубежной версии v1.0.0',
                     'items': [
                         'Единый ZIP-пакет плагина CAD для 12 сборок: AutoCAD 2018–2027, ZWCAD 2024–2026, GstarCAD 2025–2027, с лентой CUIX, RapidOCR и PdfToCad.',
@@ -712,9 +745,20 @@ V2 = {
             'subtitle': 'เราพัฒนาและดูแลปลั๊กอิน CAD เวอร์ชันเดสก์ท็อป และระบบลิขสิทธิ์ฮ่องกงอย่างต่อเนื่อง',
             'releases': [
                 {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'เดสก์ท็อปล่าสุด',
+                    'title': 'อัปเดตเดสก์ท็อป v1.0.1: ยกระดับ OCR และคุณภาพการแปลเอกสาร Word',
+                    'items': [
+                        'OCR ภาษาซีริลลิกออฟไลน์และระบบกันล้นสำหรับ PDF สแกน: แยกคอลัมน์อัตโนมัติ ปรับขนาดฟอนต์ให้สม่ำเสมอ และแยก URL/อีเมลชัดเจน',
+                        'ระบบควบคุมคุณภาพเอกสาร Word สำหรับงานประมูลต่างประเทศ: แปลซ้ำอัตโนมัติเมื่อตกหล่น ใส่คอมเมนต์จุดที่ควรตรวจ และจัดหน้าสวยงามขึ้น',
+                        'เพิ่มบริบทหัวข้อในการแปลแบบกลุ่ม และปรับปรุงขั้นตอนติดตั้ง ODA File Converter ให้ชัดเจนยิ่งขึ้น',
+                    ],
+                },
+                {
                     'ver': 'v1.0.0',
                     'date': '2026-12-15',
-                    'badge': 'เวอร์ชันล่าสุด',
+                    'badge': 'เปิดตัวทางการ',
                     'title': 'เปิดตัวเวอร์ชันต่างประเทศ v1.0.0 อย่างเป็นทางการ',
                     'items': [
                         'แพ็กเกจปลั๊กอิน CAD 12 รุ่น: AutoCAD 2018–2027, ZWCAD 2024–2026, GstarCAD 2025–2027 พร้อม Ribbon CUIX, RapidOCR และ PdfToCad',
@@ -879,9 +923,20 @@ V2 = {
             'subtitle': 'Chúng tôi liên tục bảo trì và nâng cấp Plugin CAD, bản Desktop và hạ tầng cấp phép tại Hồng Kông.',
             'releases': [
                 {
+                    'ver': 'v1.0.1',
+                    'date': '2026-12-16',
+                    'badge': 'Desktop Mới Nhất',
+                    'title': 'Cập nhật Desktop v1.0.1: OCR chữ Cyrillic & bảo vệ chất lượng Word',
+                    'items': [
+                        'OCR Cyrillic offline và bảo vệ bố cục PDF scan: tách cột độc lập, chống tràn lề, đồng bộ cỡ chữ và tách sạch URL/email.',
+                        'Bảo vệ chất lượng dịch Word cho hồ sơ thầu nước ngoài: tự động dịch lại đoạn lỗi, gắn chú thích kiểm tra và tối ưu bảng lớn.',
+                        'Bổ sung ngữ cảnh chương mục khi dịch hàng loạt và cải thiện hướng dẫn cài đặt ODA File Converter.',
+                    ],
+                },
+                {
                     'ver': 'v1.0.0',
                     'date': '2026-12-15',
-                    'badge': 'Phiên bản hiện tại',
+                    'badge': 'Phát hành chính thức',
                     'title': 'Phát hành chính thức bản quốc tế v1.0.0',
                     'items': [
                         'Gói Plugin CAD 12 kiến trúc: AutoCAD 2018–2027, ZWCAD 2024–2026, GstarCAD 2025–2027 kèm Ribbon CUIX, RapidOCR và PdfToCad.',
