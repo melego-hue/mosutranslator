@@ -45,4 +45,184 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/"/>
   </url>
+  <url>
+    <loc>https://mosutranslator.com/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/cad/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/cad/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/cad/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/en/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/cad/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/cad/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/cad/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/ru/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/cad/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/cad/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/cad/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/th/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/cad/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/cad/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/cad/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/vi/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/cad/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/cad/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/cad/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/desktop/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/en/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/desktop/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/ru/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/desktop/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/th/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/desktop/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/vi/desktop/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/desktop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/desktop/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/api/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/api/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/api/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/api/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/en/api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/api/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/api/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/api/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/api/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/ru/api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/api/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/api/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/api/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/api/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/th/api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/api/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/api/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/api/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/api/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/vi/api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/api/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/api/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/api/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/api/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/changelog/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/en/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/changelog/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/ru/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/changelog/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/th/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/changelog/"/>
+  </url>
+  <url>
+    <loc>https://mosutranslator.com/vi/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://mosutranslator.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mosutranslator.com/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mosutranslator.com/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://mosutranslator.com/th/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://mosutranslator.com/vi/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mosutranslator.com/en/changelog/"/>
+  </url>
 </urlset>
