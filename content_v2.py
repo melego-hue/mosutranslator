@@ -19,7 +19,15 @@ API_PROVIDERS = [
         'preset': True,
         'signup': 'https://platform.deepseek.com',
         'endpoint': 'https://api.deepseek.com/v1/chat/completions',
-        'models': 'deepseek-chat',
+        'models': 'deepseek-flash（默认，关闭 thinking）',
+    },
+    {
+        'id': 'deepl',
+        'name': 'DeepL',
+        'preset': True,
+        'signup': 'https://www.deepl.com/pro-api',
+        'endpoint': 'https://api-free.deepl.com/v2/translate',
+        'models': 'DeepL Translate API（付费版改 api.deepl.com）',
     },
     {
         'id': 'openai',
@@ -174,7 +182,7 @@ V2 = {
         },
         'api_page': {
             'meta_title': 'API 与大模型配置指南 | 墨鼠翻译 MOSU',
-            'meta_desc': '查看墨鼠海外版支持的全部大模型与官方 API Key 申请网址，支持 DeepSeek、OpenAI、Gemini、阿里云百炼、火山方舟、OpenRouter 与本地 Ollama。',
+            'meta_desc': '查看墨鼠海外版支持的全部大模型与官方 API Key 申请网址，支持 DeepSeek、DeepL、OpenAI、Gemini、阿里云百炼、火山方舟、OpenRouter 与本地 Ollama。',
             'kicker': '自带 API · 透明可控',
             'title': '大模型与 API 配置指南',
             'subtitle': '墨鼠只收年度软件授权费，不对翻译 Token 加价。您可以直接申请下方任意官方模型商的 API Key，按官方底价直连调用。',
@@ -185,9 +193,10 @@ V2 = {
                 ('自由切换多模型', '可按语种（英/俄/泰/越）或保密等级随时切换不同模型，甚至接入企业内网 Ollama。'),
             ],
             'list_title': '主流模型商官方申请入口与接口地址',
-            'list_desc': '软件已内置 DeepSeek、OpenAI、阿里云百炼、火山引擎方舟、百度千帆等常用预设；其余兼容 OpenAI Chat Completions 协议的平台，填入下方接口地址即可使用。',
+            'list_desc': '软件已内置 DeepSeek（默认 flash）、DeepL、OpenAI、阿里云百炼、火山引擎方舟、百度千帆等常用预设；其余兼容 OpenAI Chat Completions 协议的平台，填入下方接口地址即可使用。',
             'provider_notes': {
-                'deepseek': '性价比极高，中英及多语工程术语稳定，海外与国内均可直接充值使用。',
+                'deepseek': '默认 deepseek-flash（关闭 thinking），性价比高，中英及多语工程术语稳定。',
+                'deepl': '海外常用机器翻译引擎；免费版用 api-free，付费版改 api.deepl.com，适合已有 DeepL 账号的团队。',
                 'openai': '海外团队最常用，英/俄/泰/越综合表现均衡，适合欧美及跨国交付项目。',
                 'qwen': '阿里云官方平台，中文工程规范理解强，支持东南亚语种与多种 Qwen 模型。',
                 'ark': '字节跳动火山方舟平台，响应速度快，适合大批量图纸高并发翻译。',
@@ -210,6 +219,17 @@ V2 = {
             'title': '版本更新日志',
             'subtitle': '我们持续维护海外版 CAD 插件、独立桌面版与香港授权服务。每一版改动透明记录，让团队采购更放心。',
             'releases': [
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'CAD 最新',
+                    'title': 'CAD 插件 v1.0.2：DeepSeek flash 默认、DeepL 预设与智能合段标尺修复',
+                    'items': [
+                        'DeepSeek 默认模型改为 deepseek-flash，并在翻译请求中关闭 thinking，降低延迟与费用。',
+                        '新增 DeepL 官方翻译 API 预设（免费/付费端点可切换），方便海外团队复用已有 DeepL 账号。',
+                        '智能合段 MText 标尺按栏距与行宽分位数设定，避免最长单行把标尺拉进邻栏；译文尽量铺满原选区。',
+                    ],
+                },
                 {
                     'ver': 'v1.0.2',
                     'date': '2026-12-16',
@@ -374,9 +394,10 @@ V2 = {
                 ('Switch Models Anytime', 'Pick the best model for English, Russian, Thai, or Vietnamese—or run private local Ollama models.'),
             ],
             'list_title': 'Official API Signup Links & Endpoints',
-            'list_desc': 'DeepSeek, OpenAI, Alibaba Model Studio, Volcengine Ark, and Baidu Qianfan are built-in presets. Any other OpenAI Chat Completions compatible endpoint works via Custom Base URL.',
+            'list_desc': 'DeepSeek (flash default), DeepL, OpenAI, Alibaba Model Studio, Volcengine Ark, and Baidu Qianfan are built-in presets. Any other OpenAI Chat Completions compatible endpoint works via Custom Base URL.',
             'provider_notes': {
-                'deepseek': 'Highly cost-effective with strong engineering terminology accuracy across Chinese, English, and major languages.',
+                'deepseek': 'Defaults to deepseek-flash with thinking disabled; strong engineering terminology across Chinese, English, and major languages.',
+                'deepl': 'Official DeepL Translate API; use api-free for Free keys or api.deepl.com for Pro.',
                 'openai': 'Widely used by international engineering teams with balanced quality across EN/RU/TH/VI.',
                 'qwen': 'Alibaba Cloud Model Studio; strong Chinese engineering standards and Southeast Asian language support.',
                 'ark': 'Volcengine Ark platform; fast throughput for high-volume batch drawing translation.',
@@ -399,6 +420,17 @@ V2 = {
             'title': 'Changelog & Updates',
             'subtitle': 'We actively maintain the overseas CAD Plugin, Standalone Desktop, and Hong Kong licensing infrastructure.',
             'releases': [
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'Latest CAD',
+                    'title': 'CAD Plugin v1.0.2: DeepSeek flash default, DeepL preset, smart-join ruler fix',
+                    'items': [
+                        'DeepSeek default model is now deepseek-flash with thinking disabled for faster, cheaper CAD translation.',
+                        'Added official DeepL Translate API preset (Free/Pro endpoints) for teams that already use DeepL.',
+                        'Smart-join MText ruler width now follows column gutters and row percentiles so long single lines no longer spill into the next column.',
+                    ],
+                },
                 {
                     'ver': 'v1.0.2',
                     'date': '2026-12-16',
@@ -563,9 +595,10 @@ V2 = {
                 ('Свобода выбора модели', 'Выбирайте лучшую модель для русского и технических терминов или подключайте локальный Ollama.'),
             ],
             'list_title': 'Официальные сайты получения API Key и адреса эндпоинтов',
-            'list_desc': 'DeepSeek, OpenAI, Alibaba Model Studio, Volcengine Ark и Baidu Qianfan встроены в пресеты. Любой другой OpenAI-совместимый API подключается через Custom Base URL.',
+            'list_desc': 'DeepSeek (по умолчанию flash), DeepL, OpenAI, Alibaba Model Studio, Volcengine Ark и Baidu Qianfan встроены в пресеты. Любой другой OpenAI-совместимый API подключается через Custom Base URL.',
             'provider_notes': {
-                'deepseek': 'Отличное соотношение цены и качества для технических переводов и больших пакетов.',
+                'deepseek': 'По умолчанию deepseek-flash с отключённым thinking; отличное соотношение цены и качества для технических переводов.',
+                'deepl': 'Официальный DeepL Translate API; Free — api-free.deepl.com, Pro — api.deepl.com.',
                 'openai': 'Универсальный международный стандарт для русского, английского и других языков.',
                 'qwen': 'Облако Alibaba Model Studio; сильная работа с китайскими инженерными стандартами.',
                 'ark': 'Платформа Volcengine Ark с высокой скоростью для массового перевода чертежей.',
@@ -588,6 +621,17 @@ V2 = {
             'title': 'История обновлений',
             'subtitle': 'Мы регулярно развиваем плагин CAD, десктоп-версию и инфраструктуру лицензирования.',
             'releases': [
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'Актуальный CAD',
+                    'title': 'CAD-плагин v1.0.2: DeepSeek flash по умолчанию, пресет DeepL и правка линейки smart-join',
+                    'items': [
+                        'Модель DeepSeek по умолчанию — deepseek-flash с отключённым thinking для более быстрых и дешёвых переводов чертежей.',
+                        'Добавлен официальный пресет DeepL Translate API (Free/Pro) для команд с уже существующим аккаунтом DeepL.',
+                        'Ширина линейки MText при smart-join учитывает межколоночные зазоры и процентили строк, чтобы длинные одиночные строки не заходили в соседнюю колонку.',
+                    ],
+                },
                 {
                     'ver': 'v1.0.2',
                     'date': '2026-12-16',
@@ -752,9 +796,10 @@ V2 = {
                 ('สลับโมเดลได้อิสระ', 'เลือกโมเดลที่เก่งภาษาไทย อังกฤษ หรือรัสเซีย หรือเชื่อมต่อ Ollama ภายในองค์กรได้'),
             ],
             'list_title': 'ลิงก์สมัคร API ทางการและ URL ปลายทาง',
-            'list_desc': 'DeepSeek, OpenAI, Alibaba Model Studio, Volcengine Ark และ Baidu Qianfan มีพรีเซ็ตในตัว ส่วนผู้ให้บริการอื่นที่รองรับ OpenAI Chat Completions ใส่ URL ด้านล่างได้ทันที',
+            'list_desc': 'DeepSeek (ค่าเริ่มต้น flash), DeepL, OpenAI, Alibaba Model Studio, Volcengine Ark และ Baidu Qianfan มีพรีเซ็ตในตัว ส่วนผู้ให้บริการอื่นที่รองรับ OpenAI Chat Completions ใส่ URL ด้านล่างได้ทันที',
             'provider_notes': {
-                'deepseek': 'คุ้มค่ามาก แปลศัพท์วิศวกรรมจีน-อังกฤษและหลายภาษาได้แม่นยำ',
+                'deepseek': 'ค่าเริ่มต้น deepseek-flash ปิด thinking คุ้มค่า แปลศัพท์วิศวกรรมได้แม่นยำ',
+                'deepl': 'DeepL Translate API ทางการ; ฟรีใช้ api-free แบบ Pro ใช้ api.deepl.com',
                 'openai': 'ได้รับความนิยมสูงในงานโครงการต่างประเทศ สมดุลดีทั้งภาษาอังกฤษ ไทย และรัสเซีย',
                 'qwen': 'แพลตฟอร์ม Alibaba Model Studio เข้าใจมาตรฐานวิศวกรรมจีนและภาษาเอเชียตะวันออกเฉียงใต้ได้ดี',
                 'ark': 'แพลตฟอร์ม Volcengine Ark ตอบสนองไว เหมาะกับงานแปลแบบปริมาณมาก',
@@ -777,6 +822,17 @@ V2 = {
             'title': 'บันทึกการอัปเดตเวอร์ชัน',
             'subtitle': 'เราพัฒนาและดูแลปลั๊กอิน CAD เวอร์ชันเดสก์ท็อป และระบบลิขสิทธิ์ฮ่องกงอย่างต่อเนื่อง',
             'releases': [
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'ปลั๊กอิน CAD ล่าสุด',
+                    'title': 'ปลั๊กอิน CAD v1.0.2: DeepSeek flash เป็นค่าเริ่มต้น พรีเซ็ต DeepL และแก้ไม้บรรทัด smart-join',
+                    'items': [
+                        'โมเดล DeepSeek เริ่มต้นเป็น deepseek-flash และปิด thinking เพื่อแปลแบบ CAD ได้เร็วและถูกกว่า',
+                        'เพิ่มพรีเซ็ต DeepL Translate API ทางการ (Free/Pro) สำหรับทีมที่มีบัญชี DeepL อยู่แล้ว',
+                        'ความกว้างไม้บรรทัด MText ของ smart-join อิงระยะคอลัมน์และเปอร์เซ็นไทล์ของแถว ลดการล้นไปคอลัมน์ข้างเคียง',
+                    ],
+                },
                 {
                     'ver': 'v1.0.2',
                     'date': '2026-12-16',
@@ -941,9 +997,10 @@ V2 = {
                 ('Tự do chuyển đổi mô hình', 'Chọn mô hình mạnh nhất cho tiếng Việt, tiếng Anh hoặc chạy Ollama nội bộ cho dự án bảo mật cao.'),
             ],
             'list_title': 'Link đăng ký API chính thức & Địa chỉ Endpoint',
-            'list_desc': 'DeepSeek, OpenAI, Alibaba Model Studio, Volcengine Ark và Baidu Qianfan đã được cài sẵn. Mọi dịch vụ tương thích OpenAI Chat Completions đều dùng được qua URL tùy chỉnh.',
+            'list_desc': 'DeepSeek (mặc định flash), DeepL, OpenAI, Alibaba Model Studio, Volcengine Ark và Baidu Qianfan đã được cài sẵn. Mọi dịch vụ tương thích OpenAI Chat Completions đều dùng được qua URL tùy chỉnh.',
             'provider_notes': {
-                'deepseek': 'Chi phí rất tối ưu, chất lượng thuật ngữ kỹ thuật ổn định cho nhiều ngôn ngữ.',
+                'deepseek': 'Mặc định deepseek-flash, tắt thinking; chi phí tối ưu, thuật ngữ kỹ thuật ổn định.',
+                'deepl': 'DeepL Translate API chính thức; Free dùng api-free, Pro dùng api.deepl.com.',
                 'openai': 'Phổ biến nhất với các dự án quốc tế, cân bằng tốt cho tiếng Việt, Anh, Nga, Thái.',
                 'qwen': 'Alibaba Model Studio; mạnh về tiêu chuẩn kỹ thuật Trung Quốc và ngôn ngữ Đông Nam Á.',
                 'ark': 'Nền tảng Volcengine Ark tốc độ phản hồi nhanh, phù hợp dịch hàng loạt khối lượng lớn.',
@@ -966,6 +1023,17 @@ V2 = {
             'title': 'Nhật ký cập nhật',
             'subtitle': 'Chúng tôi liên tục bảo trì và nâng cấp Plugin CAD, bản Desktop và hạ tầng cấp phép tại Hồng Kông.',
             'releases': [
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'CAD Mới Nhất',
+                    'title': 'Plugin CAD v1.0.2: DeepSeek flash mặc định, preset DeepL và sửa thước smart-join',
+                    'items': [
+                        'Mô hình DeepSeek mặc định là deepseek-flash với thinking tắt để dịch CAD nhanh và tiết kiệm hơn.',
+                        'Thêm preset DeepL Translate API chính thức (Free/Pro) cho đội ngũ đã có tài khoản DeepL.',
+                        'Chiều rộng thước MText smart-join theo khoảng cột và phân vị hàng, tránh dòng dài tràn sang cột kế.',
+                    ],
+                },
                 {
                     'ver': 'v1.0.2',
                     'date': '2026-12-16',
