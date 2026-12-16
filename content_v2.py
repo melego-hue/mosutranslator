@@ -220,9 +220,20 @@ V2 = {
             'subtitle': '我们持续维护海外版 CAD 插件、独立桌面版与香港授权服务。每一版改动透明记录，让团队采购更放心。',
             'releases': [
                 {
-                    'ver': 'v1.0.2',
+                    'ver': 'v1.0.3',
                     'date': '2026-12-17',
                     'badge': 'CAD 最新',
+                    'title': 'CAD 插件 v1.0.3：Setup.exe 安装包 + PDF 说明书',
+                    'items': [
+                        '对外发布改为 Certum 签名的 Setup.exe 安装包，并附带 MosuCAD-Guide.pdf 安装与使用说明。',
+                        '内置 DeepSeek 默认 deepseek-flash（关闭 thinking）与 DeepL 官方翻译 API 预设。',
+                        '智能合段 MText 标尺按栏距与行宽分位数设定，避免最长单行把标尺拉进邻栏。',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': '历史版本',
                     'title': 'CAD 插件 v1.0.2：DeepSeek flash 默认、DeepL 预设与智能合段标尺修复',
                     'items': [
                         'DeepSeek 默认模型改为 deepseek-flash，并在翻译请求中关闭 thinking，降低延迟与费用。',
@@ -421,9 +432,20 @@ V2 = {
             'subtitle': 'We actively maintain the overseas CAD Plugin, Standalone Desktop, and Hong Kong licensing infrastructure.',
             'releases': [
                 {
-                    'ver': 'v1.0.2',
+                    'ver': 'v1.0.3',
                     'date': '2026-12-17',
                     'badge': 'Latest CAD',
+                    'title': 'CAD Plugin v1.0.3: Setup.exe installer + PDF guide',
+                    'items': [
+                        'Customer download is now a Certum-signed Setup.exe package with MosuCAD-Guide.pdf included.',
+                        'Bundles DeepSeek deepseek-flash default (thinking disabled) and official DeepL Translate API preset.',
+                        'Smart-join MText ruler width follows column gutters and row percentiles to avoid spilling into the next column.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'Previous Release',
                     'title': 'CAD Plugin v1.0.2: DeepSeek flash default, DeepL preset, smart-join ruler fix',
                     'items': [
                         'DeepSeek default model is now deepseek-flash with thinking disabled for faster, cheaper CAD translation.',
@@ -622,9 +644,20 @@ V2 = {
             'subtitle': 'Мы регулярно развиваем плагин CAD, десктоп-версию и инфраструктуру лицензирования.',
             'releases': [
                 {
-                    'ver': 'v1.0.2',
+                    'ver': 'v1.0.3',
                     'date': '2026-12-17',
                     'badge': 'Актуальный CAD',
+                    'title': 'CAD-плагин v1.0.3: установщик Setup.exe + PDF-руководство',
+                    'items': [
+                        'Публичный пакет теперь содержит подписанный Setup.exe и файл MosuCAD-Guide.pdf.',
+                        'В комплекте DeepSeek deepseek-flash по умолчанию (thinking выключен) и пресет DeepL Translate API.',
+                        'Ширина линейки MText при smart-join учитывает межколоночные зазоры и процентили строк.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'Предыдущая версия',
                     'title': 'CAD-плагин v1.0.2: DeepSeek flash по умолчанию, пресет DeepL и правка линейки smart-join',
                     'items': [
                         'Модель DeepSeek по умолчанию — deepseek-flash с отключённым thinking для более быстрых и дешёвых переводов чертежей.',
@@ -823,9 +856,20 @@ V2 = {
             'subtitle': 'เราพัฒนาและดูแลปลั๊กอิน CAD เวอร์ชันเดสก์ท็อป และระบบลิขสิทธิ์ฮ่องกงอย่างต่อเนื่อง',
             'releases': [
                 {
-                    'ver': 'v1.0.2',
+                    'ver': 'v1.0.3',
                     'date': '2026-12-17',
                     'badge': 'ปลั๊กอิน CAD ล่าสุด',
+                    'title': 'ปลั๊กอิน CAD v1.0.3: ตัวติดตั้ง Setup.exe + คู่มือ PDF',
+                    'items': [
+                        'แพ็กเกจสาธารณะมี Setup.exe ที่ลงนามแล้วพร้อมไฟล์คู่มือ MosuCAD-Guide.pdf',
+                        'มาพร้อม DeepSeek deepseek-flash เป็นค่าเริ่มต้น (ปิด thinking) และพรีเซ็ต DeepL Translate API',
+                        'ความกว้างไม้บรรทัด MText ของ smart-join อิงระยะคอลัมน์และเปอร์เซ็นไทล์ของแถว',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'เวอร์ชันก่อนหน้า',
                     'title': 'ปลั๊กอิน CAD v1.0.2: DeepSeek flash เป็นค่าเริ่มต้น พรีเซ็ต DeepL และแก้ไม้บรรทัด smart-join',
                     'items': [
                         'โมเดล DeepSeek เริ่มต้นเป็น deepseek-flash และปิด thinking เพื่อแปลแบบ CAD ได้เร็วและถูกกว่า',
@@ -1024,9 +1068,20 @@ V2 = {
             'subtitle': 'Chúng tôi liên tục bảo trì và nâng cấp Plugin CAD, bản Desktop và hạ tầng cấp phép tại Hồng Kông.',
             'releases': [
                 {
-                    'ver': 'v1.0.2',
+                    'ver': 'v1.0.3',
                     'date': '2026-12-17',
                     'badge': 'CAD Mới Nhất',
+                    'title': 'Plugin CAD v1.0.3: bộ cài Setup.exe + hướng dẫn PDF',
+                    'items': [
+                        'Gói công khai gồm Setup.exe đã ký Certum và file hướng dẫn MosuCAD-Guide.pdf.',
+                        'Kèm DeepSeek deepseek-flash mặc định (tắt thinking) và preset DeepL Translate API.',
+                        'Chiều rộng thước MText smart-join theo khoảng cột và phân vị hàng.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.2',
+                    'date': '2026-12-17',
+                    'badge': 'Phiên bản trước',
                     'title': 'Plugin CAD v1.0.2: DeepSeek flash mặc định, preset DeepL và sửa thước smart-join',
                     'items': [
                         'Mô hình DeepSeek mặc định là deepseek-flash với thinking tắt để dịch CAD nhanh và tiết kiệm hơn.',
