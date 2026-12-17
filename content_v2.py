@@ -220,9 +220,20 @@ V2 = {
             'subtitle': '我们持续维护海外版 CAD 插件、独立桌面版与香港授权服务。每一版改动透明记录，让团队采购更放心。',
             'releases': [
                 {
-                    'ver': 'v1.0.3',
+                    'ver': 'v1.0.4',
                     'date': '2026-12-17',
                     'badge': 'CAD 最新',
+                    'title': 'CAD 插件 v1.0.4：框选/合段排版修复与版本联动',
+                    'items': [
+                        '框选合段写回按实际字形宽度与名义字高排版，不再把译文横穿邻表或无故放大字号。',
+                        '合段并译忽略 PDF 转出的纯空白占位文字，按原栏宽自适应铺满；一次处理一个选区，继续合段请再次点击命令。',
+                        '关于墨鼠更新为海外版信息，核心版本随发布版本统一联动为 1.0.4，API 服务显示 https://api.mosutranslator.com。',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.3',
+                    'date': '2026-12-17',
+                    'badge': '历史版本',
                     'title': 'CAD 插件 v1.0.3：Setup.exe 安装包 + PDF 说明书',
                     'items': [
                         '对外发布改为 Certum 签名的 Setup.exe 安装包，并附带 MosuCAD-Guide.pdf 安装与使用说明。',
@@ -431,9 +442,20 @@ V2 = {
             'subtitle': 'We actively maintain the overseas CAD Plugin, Standalone Desktop, and Hong Kong licensing infrastructure.',
             'releases': [
                 {
-                    'ver': 'v1.0.3',
+                    'ver': 'v1.0.4',
                     'date': '2026-12-17',
                     'badge': 'Latest CAD',
+                    'title': 'CAD Plugin v1.0.4: Box-Select / Smart-Join Layout Fixes and Version Sync',
+                    'items': [
+                        'Box-select group writeback now uses the actual glyph width and nominal text height, preventing translations from crossing adjacent tables or being enlarged.',
+                        'Smart Join & Translate ignores invisible whitespace-only MText placeholders from PDF imports and adaptively fills the original column; each run handles one selection, so click the command again for the next block.',
+                        'About Mosu now shows the overseas edition, with the core version linked to the release (1.0.4) and the API service shown as https://api.mosutranslator.com.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.3',
+                    'date': '2026-12-17',
+                    'badge': 'Previous Release',
                     'title': 'CAD Plugin v1.0.3: Setup.exe installer + PDF guide',
                     'items': [
                         'Customer download is now a Certum-signed Setup.exe package with MosuCAD-Guide.pdf included.',
@@ -642,9 +664,20 @@ V2 = {
             'subtitle': 'Мы регулярно развиваем плагин CAD, десктоп-версию и инфраструктуру лицензирования.',
             'releases': [
                 {
-                    'ver': 'v1.0.3',
+                    'ver': 'v1.0.4',
                     'date': '2026-12-17',
                     'badge': 'Актуальный CAD',
+                    'title': 'CAD-плагин v1.0.4: исправление вёрстки при рамном выборе и умном объединении, синхронизация версии',
+                    'items': [
+                        'При рамном выборе объединённый текст теперь записывается с учётом реальной ширины глифов и номинальной высоты, поэтому перевод не заезжает на соседние таблицы и не увеличивается.',
+                        'Команда «Объединить и перевести» игнорирует невидимые MText-заполнители из пробелов после импорта PDF и адаптивно заполняет исходную колонку; каждый запуск обрабатывает один выбор, для следующего блока запустите команду снова.',
+                        'Раздел «О программе» показывает зарубежную версию: версия ядра привязана к релизу (1.0.4), API-сервис — https://api.mosutranslator.com.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.3',
+                    'date': '2026-12-17',
+                    'badge': 'Предыдущая версия',
                     'title': 'CAD-плагин v1.0.3: установщик Setup.exe + PDF-руководство',
                     'items': [
                         'Публичный пакет теперь содержит подписанный Setup.exe и файл MosuCAD-Guide.pdf.',
@@ -853,9 +886,20 @@ V2 = {
             'subtitle': 'เราพัฒนาและดูแลปลั๊กอิน CAD เวอร์ชันเดสก์ท็อป และระบบลิขสิทธิ์ฮ่องกงอย่างต่อเนื่อง',
             'releases': [
                 {
-                    'ver': 'v1.0.3',
+                    'ver': 'v1.0.4',
                     'date': '2026-12-17',
                     'badge': 'ปลั๊กอิน CAD ล่าสุด',
+                    'title': 'ปลั๊กอิน CAD v1.0.4: แก้การจัดวางเมื่อเลือกเป็นกรอบ/รวมย่อหน้า และผูกเวอร์ชัน',
+                    'items': [
+                        'การเขียนกลับข้อความที่รวมจากกรอบเลือกใช้ความกว้างตัวอักษรจริงและความสูงตัวอักษรตามที่กำหนด ข้อความแปลจึงไม่ล้ำเข้าไปในตารางข้างเคียงหรือถูกขยายขนาด',
+                        'คำสั่งรวมย่อหน้าและแปลจะข้ามข้อความ MText ที่มีแต่ช่องว่างจาก PDF และปรับความกว้างให้เต็มคอลัมน์เดิมแบบอัตโนมัติ แต่ละครั้งจัดการหนึ่งกรอบเลือก หากจะทำต่อให้เรียกคำสั่งอีกครั้ง',
+                        'หน้าข้อมูลเกี่ยวกับ MOSU แสดงเป็นเวอร์ชันต่างประเทศ โดยเวอร์ชันหลักผูกกับรีลีส (1.0.4) และแสดงบริการ API เป็น https://api.mosutranslator.com',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.3',
+                    'date': '2026-12-17',
+                    'badge': 'เวอร์ชันก่อนหน้า',
                     'title': 'ปลั๊กอิน CAD v1.0.3: ตัวติดตั้ง Setup.exe + คู่มือ PDF',
                     'items': [
                         'แพ็กเกจสาธารณะมี Setup.exe ที่ลงนามแล้วพร้อมไฟล์คู่มือ MosuCAD-Guide.pdf',
@@ -1064,9 +1108,20 @@ V2 = {
             'subtitle': 'Chúng tôi liên tục bảo trì và nâng cấp Plugin CAD, bản Desktop và hạ tầng cấp phép tại Hồng Kông.',
             'releases': [
                 {
-                    'ver': 'v1.0.3',
+                    'ver': 'v1.0.4',
                     'date': '2026-12-17',
                     'badge': 'CAD Mới Nhất',
+                    'title': 'Plugin CAD v1.0.4: sửa bố cục khi chọn khung / gộp đoạn thông minh và đồng bộ phiên bản',
+                    'items': [
+                        'Khi ghi ngược văn bản gộp từ vùng chọn khung, plugin dùng chiều rộng glyph thực tế và chiều cao chữ danh nghĩa, tránh bản dịch tràn sang bảng kế bên hoặc bị phóng to.',
+                        'Lệnh gộp đoạn và dịch bỏ qua các MText chỉ chứa khoảng trắng do chuyển PDF tạo ra và tự động lấp đầy chiều rộng cột gốc; mỗi lần chạy xử lý một vùng chọn, cần chạy lại lệnh cho đoạn tiếp theo.',
+                        'Mục Giới thiệu MOSU hiển thị bản quốc tế, phiên bản lõi gắn với bản phát hành (1.0.4), dịch vụ API hiển thị https://api.mosutranslator.com.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.3',
+                    'date': '2026-12-17',
+                    'badge': 'Phiên bản trước',
                     'title': 'Plugin CAD v1.0.3: bộ cài Setup.exe + hướng dẫn PDF',
                     'items': [
                         'Gói công khai gồm Setup.exe đã ký Certum và file hướng dẫn MosuCAD-Guide.pdf.',
