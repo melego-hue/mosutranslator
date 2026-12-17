@@ -220,9 +220,20 @@ V2 = {
             'subtitle': '我们持续维护海外版 CAD 插件、独立桌面版与香港授权服务。每一版改动透明记录，让团队采购更放心。',
             'releases': [
                 {
-                    'ver': 'v1.0.4',
+                    'ver': 'v1.0.5',
                     'date': '2026-12-17',
                     'badge': 'CAD 最新',
+                    'title': 'CAD 插件 v1.0.5：修复命令注册问题，恢复全部命令与菜单',
+                    'items': [
+                        '修复 1.0.4 构建脚本误将兼容命令 MOSUHK 替换为 MOSUOVERSEAS、产生同名命令导致 AutoCAD eDuplicateKey 的问题；全部命令与菜单已恢复。',
+                        '重新编译并签名全部 12 个宿主，版本号、关于墨鼠、说明书与安装包统一联动为 1.0.5。',
+                        '1.0.4 已撤回，请所有 1.0.4 用户升级到 1.0.5。',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.4',
+                    'date': '2026-12-17',
+                    'badge': '已撤回',
                     'title': 'CAD 插件 v1.0.4：框选/合段排版修复与版本联动',
                     'items': [
                         '框选合段写回按实际字形宽度与名义字高排版，不再把译文横穿邻表或无故放大字号。',
@@ -442,9 +453,20 @@ V2 = {
             'subtitle': 'We actively maintain the overseas CAD Plugin, Standalone Desktop, and Hong Kong licensing infrastructure.',
             'releases': [
                 {
-                    'ver': 'v1.0.4',
+                    'ver': 'v1.0.5',
                     'date': '2026-12-17',
                     'badge': 'Latest CAD',
+                    'title': 'CAD Plugin v1.0.5: Command Registration Fix — All Commands and Menus Restored',
+                    'items': [
+                        'Fixed the 1.0.4 build script that rewrote the legacy MOSUHK command as MOSUOVERSEAS, creating a duplicate command and AutoCAD eDuplicateKey; all commands and menus are working again.',
+                        'Rebuilt and signed all 12 host variants, with the release version, About/Mosu information, guide and installer aligned to 1.0.5.',
+                        '1.0.4 has been withdrawn; all 1.0.4 users should upgrade to 1.0.5.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.4',
+                    'date': '2026-12-17',
+                    'badge': 'Withdrawn',
                     'title': 'CAD Plugin v1.0.4: Box-Select / Smart-Join Layout Fixes and Version Sync',
                     'items': [
                         'Box-select group writeback now uses the actual glyph width and nominal text height, preventing translations from crossing adjacent tables or being enlarged.',
@@ -664,9 +686,20 @@ V2 = {
             'subtitle': 'Мы регулярно развиваем плагин CAD, десктоп-версию и инфраструктуру лицензирования.',
             'releases': [
                 {
-                    'ver': 'v1.0.4',
+                    'ver': 'v1.0.5',
                     'date': '2026-12-17',
                     'badge': 'Актуальный CAD',
+                    'title': 'CAD-плагин v1.0.5: исправлена регистрация команд, все команды и меню восстановлены',
+                    'items': [
+                        'Исправлен сборочный скрипт 1.0.4, который переименовывал совместимую команду MOSUHK в MOSUOVERSEAS и создавал дубликат команды, из-за чего AutoCAD выдавал eDuplicateKey; команды и меню снова работают.',
+                        'Пересобраны и подписаны все 12 вариантов хостов; версия, сведения «О программе», руководство и установщик приведены к 1.0.5.',
+                        'Версия 1.0.4 отозвана; всем пользователям 1.0.4 рекомендуется обновиться до 1.0.5.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.4',
+                    'date': '2026-12-17',
+                    'badge': 'Отозвано',
                     'title': 'CAD-плагин v1.0.4: исправление вёрстки при рамном выборе и умном объединении, синхронизация версии',
                     'items': [
                         'При рамном выборе объединённый текст теперь записывается с учётом реальной ширины глифов и номинальной высоты, поэтому перевод не заезжает на соседние таблицы и не увеличивается.',
@@ -886,9 +919,20 @@ V2 = {
             'subtitle': 'เราพัฒนาและดูแลปลั๊กอิน CAD เวอร์ชันเดสก์ท็อป และระบบลิขสิทธิ์ฮ่องกงอย่างต่อเนื่อง',
             'releases': [
                 {
-                    'ver': 'v1.0.4',
+                    'ver': 'v1.0.5',
                     'date': '2026-12-17',
                     'badge': 'ปลั๊กอิน CAD ล่าสุด',
+                    'title': 'ปลั๊กอิน CAD v1.0.5: แก้การลงทะเบียนคำสั่ง คำสั่งและเมนูทั้งหมดกลับมาใช้งานได้',
+                    'items': [
+                        'แก้สคริปต์บิลด์ 1.0.4 ที่เปลี่ยนคำสั่งเสริม MOSUHK เป็น MOSUOVERSEAS จนเกิดคำสั่งซ้ำและ AutoCAD แสดง eDuplicateKey; คำสั่งและเมนูกลับมาใช้งานได้แล้ว',
+                        'คอมไพล์และลงนามโฮสต์ทั้ง 12 แบบใหม่ โดยเวอร์ชัน ข้อมูลเกี่ยวกับ MOSU คู่มือ และตัวติดตั้งตรงกันที่ 1.0.5',
+                        'ถอนเวอร์ชัน 1.0.4 แล้ว ผู้ใช้ 1.0.4 ทุกคนควรอัปเกรดเป็น 1.0.5',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.4',
+                    'date': '2026-12-17',
+                    'badge': 'ถอนแล้ว',
                     'title': 'ปลั๊กอิน CAD v1.0.4: แก้การจัดวางเมื่อเลือกเป็นกรอบ/รวมย่อหน้า และผูกเวอร์ชัน',
                     'items': [
                         'การเขียนกลับข้อความที่รวมจากกรอบเลือกใช้ความกว้างตัวอักษรจริงและความสูงตัวอักษรตามที่กำหนด ข้อความแปลจึงไม่ล้ำเข้าไปในตารางข้างเคียงหรือถูกขยายขนาด',
@@ -1108,9 +1152,20 @@ V2 = {
             'subtitle': 'Chúng tôi liên tục bảo trì và nâng cấp Plugin CAD, bản Desktop và hạ tầng cấp phép tại Hồng Kông.',
             'releases': [
                 {
-                    'ver': 'v1.0.4',
+                    'ver': 'v1.0.5',
                     'date': '2026-12-17',
                     'badge': 'CAD Mới Nhất',
+                    'title': 'Plugin CAD v1.0.5: sửa lỗi đăng ký lệnh, khôi phục toàn bộ lệnh và menu',
+                    'items': [
+                        'Sửa script build 1.0.4 đã đổi lệnh tương thích MOSUHK thành MOSUOVERSEAS gây trùng lệnh và AutoCAD báo eDuplicateKey; các lệnh và menu đã hoạt động trở lại.',
+                        'Biên dịch lại và ký toàn bộ 12 biến thể host; phiên bản, thông tin Giới thiệu MOSU, hướng dẫn và bộ cài được đồng bộ thành 1.0.5.',
+                        'Đã thu hồi 1.0.4; tất cả người dùng 1.0.4 nên nâng cấp lên 1.0.5.',
+                    ],
+                },
+                {
+                    'ver': 'v1.0.4',
+                    'date': '2026-12-17',
+                    'badge': 'Đã thu hồi',
                     'title': 'Plugin CAD v1.0.4: sửa bố cục khi chọn khung / gộp đoạn thông minh và đồng bộ phiên bản',
                     'items': [
                         'Khi ghi ngược văn bản gộp từ vùng chọn khung, plugin dùng chiều rộng glyph thực tế và chiều cao chữ danh nghĩa, tránh bản dịch tràn sang bảng kế bên hoặc bị phóng to.',

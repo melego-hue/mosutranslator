@@ -27,7 +27,7 @@ icons = {
 }
 
 backup_downloads = {
-    'cad': 'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.4/MosuCAD_Overseas_v1.0.4_Windows.zip',
+    'cad': 'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.5/MosuCAD_Overseas_v1.0.5_Windows.zip',
     'desktop': 'https://pub-e606350700a54dfa961d4aa19aaa30a2.r2.dev/releases/v1.0.2/MosuTranslator_Overseas_v1.0.2_Windows_x64_Setup.exe',
 }
 
